@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leen Sushi — Restaurante Japonés Premium y Tienda Online</title>
+  <meta name="description" content="Leen Sushi — sushi premium artesanal entregado a tu puerta. Explora nuestro menú, ordena en línea y disfruta sabores japoneses auténticos." />
+  <meta name="keywords" content="sushi, comida japonesa, leen sushi, delivery sushi, tienda sushi online, sushi premium, nigiri, sashimi, rolls" />
+  <meta name="author" content="Leen Sushi" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Leen Sushi — Sushi Japonés Premium" />
+  <meta property="og:description" content="Sushi premium artesanal, entregado a tu puerta." />
+  <meta property="og:type" content="website" />
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet" />
+  <!-- AOS animaciones de scroll -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Font Awesome iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Inicio Leen Sushi">
+        <span class="logo-mark">鮨</span>
+        <span class="logo-text">LEEN <em>SUSHI</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#home">Inicio</a>
+        <a href="#about">Nosotros</a>
+        <a href="#featured">Destacados</a>
+        <a href="#menu">Menú</a>
+        <a href="#promos">Promociones</a>
+        <a href="#testimonials">Reseñas</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Cambiar modo oscuro">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Abrir carrito de compras">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#menu" class="btn btn-primary hide-sm">Ordenar Ahora</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO SLIDER ============ -->
+  <section class="hero" id="home">
+    <div class="slider" id="slider">
+      <!-- Slide 1 — SIN data-aos para que se vea de entrada -->
+<div class="slide active">
+  <img src="https://i.pinimg.com/1200x/af/d9/01/afd901f54f1bdbd3b6e155d99ef60616.jpg" alt="Plato de sushi premium" />
+  <div class="slide-overlay"></div>
+  <div class="slide-content container">
+    <p class="eyebrow">和 · El arte del sushi</p>
+    <h1>Elaborado con<br/><em>dedicación absoluta.</em></h1>
+    <p class="lead">Sashimi cortado a mano, nigiri prensado a mano y rolls exclusivos — frescos desde nuestra cocina hasta tu mesa.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-primary">Ordenar Ahora</a>
+      <a href="#menu" class="btn btn-ghost">Ver Menú</a>
+    </div>
+  </div>
+</div>
+
+<!-- Slide 2 — estos sí pueden tener data-aos -->
+<div class="slide">
+  <img src="https://i.pinimg.com/1200x/0c/0d/5a/0c0d5ae9e24ef54acfbe65453167c250.jpg" alt="Chef preparando sushi" />
+  <div class="slide-overlay"></div>
+  <div class="slide-content container">
+    <p class="eyebrow">職人 · Maestría artesanal</p>
+    <h1>Cada pieza,<br/><em>una pequeña ceremonia.</em></h1>
+    <p class="lead">Técnica Edomae tradicional, ingredientes modernos, sin atajos.</p>
+    <div class="hero-cta">
+      <a href="#featured" class="btn btn-primary">Comprar Sushi</a>
+      <a href="#about" class="btn btn-ghost">Nuestra Historia</a>
+    </div>
+  </div>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide">
+  <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1400&q=80" alt="Rolls de sushi exclusivos" />
+  <div class="slide-overlay"></div>
+  <div class="slide-content container">
+    <p class="eyebrow">新鮮 · Siempre fresco</p>
+    <h1>Del mar,<br/><em>a tu puerta.</em></h1>
+    <p class="lead">Ordena en línea y llevamos la experiencia a tu hogar.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-primary">Ordenar Ahora</a>
+      <a href="#promos" class="btn btn-ghost">Ver Promociones</a>
+    </div>
+  </div>
+</div>
+    <button class="slider-arrow prev" id="prevSlide" aria-label="Slide anterior"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider-arrow next" id="nextSlide" aria-label="Slide siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Selector de slides"></div>
+  </section>
+
+  <!-- ============ NOSOTROS ============ -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-image" data-aos="fade-right">
+        <img src="https://i.pinimg.com/736x/f8/b3/cb/f8b3cbc1a7ac8c972d0efa251f49ed19.jpg" alt="Sobre Leen Sushi" />
+        <div class="about-badge">
+          <span class="kanji">鮨</span>
+          <span>Desde<br/>2018</span>
+        </div>
+      </div>
+      <div class="about-text" data-aos="fade-left">
+        <p class="eyebrow dark">Sobre Leen Sushi</p>
+        <h2>Una obsesión tranquila por los <em>bocados perfectos.</em></h2>
+        <p>Leen Sushi nació del amor por la cocina japonesa y la convicción de que el buen sushi es más que comida — es un momento. Nuestros chefs seleccionan el mejor pescado, prensan cada pieza a mano y la sirven como fue concebida.</p>
+        <p>Ya sea que cenes con nosotros u ordenes en línea, cada plato lleva la misma promesa: precisión, frescura y respeto por la tradición.</p>
+        <div class="stats">
+          <div><strong>120+</strong><span>Artículos en menú</span></div>
+          <div><strong>50k</strong><span>Clientes felices</span></div>
+          <div><strong>4.9★</strong><span>Calificación promedio</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESTACADOS ============ -->
+  <section class="section dark-section" id="featured">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow">Sushi Destacado</p>
+        <h2>Selección del chef</h2>
+        <p class="muted">Una degustación de nuestras creaciones más queridas.</p>
+      </div>
+      <div class="featured-grid" id="featuredGrid">
+        <!-- Generado por JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENÚ ============ -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow dark">Menú Completo</p>
+        <h2>Explora el menú</h2>
+        <p class="muted">Filtra por categoría y añade tus favoritos al carrito.</p>
+      </div>
+      <div class="menu-filters" id="menuFilters" role="tablist" aria-label="Filtros del menú">
+        <button class="filter active" data-filter="all">Todos</button>
+        <button class="filter" data-filter="nigiri">Nigiri</button>
+        <button class="filter" data-filter="rolls">Rolls</button>
+        <button class="filter" data-filter="sashimi">Sashimi</button>
+        <button class="filter" data-filter="sets">Sets</button>
+        <button class="filter" data-filter="drinks">Bebidas</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Generado por JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BANNER DE PROMOCIONES ============ -->
+  <section class="promo-banner" id="promos">
+    <img src="https://i.pinimg.com/736x/87/f3/52/87f35238801b894ef2cb0764091cad07.jpg" alt="Banner de promoción" class="promo-bg" />
+    <div class="promo-overlay"></div>
+    <div class="container promo-inner" data-aos="zoom-in">
+      <p class="eyebrow">Tiempo limitado</p>
+      <h2>20% de descuento en tu primer pedido</h2>
+      <p>Usa el código <strong>LEEN20</strong> al pagar. Delivery gratis en pedidos mayores a $50.</p>
+      <a href="#menu" class="btn btn-primary">Obtener Oferta</a>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow dark">Testimonios</p>
+        <h2>Amado por nuestros clientes</h2>
+      </div>
+      <div class="testi-grid">
+        <article class="testi-card" data-aos="fade-up">
+          <div class="stars">★★★★★</div>
+          <p>"El mejor sushi que he probado fuera de Tokio. El nigiri de salmón se derrite en la boca."</p>
+          <div class="testi-user">
+            <img src="https://i.pinimg.com/736x/3c/24/72/3c24727c9f9c77d38755edffc118dfe6.jpg" alt="Foto del cliente" />
+            <div><strong>Sofia M.</strong><span>Blogger de comida</span></div>
+          </div>
+        </article>
+        <article class="testi-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stars">★★★★★</div>
+          <p>"Presentación hermosa, delivery rapidísimo y los rolls son increíbles."</p>
+          <div class="testi-user">
+            <img src="https://i.pinimg.com/736x/60/52/dd/6052ddc5a4742627a5bf700e15703cce.jpg" alt="Foto del cliente" />
+            <div><strong>Daniel R.</strong><span>Cliente frecuente</span></div>
+          </div>
+        </article>
+        <article class="testi-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stars">★★★★★</div>
+          <p>"Leen Sushi convirtió nuestra noche de pareja en algo inolvidable. Totalmente recomendado."</p>
+          <div class="testi-user">
+            <img src="https://i.pinimg.com/736x/13/b7/95/13b795e2716f2370dec90eb921782731.jpg" alt="Foto del cliente" />
+            <div><strong>Aiko T.</strong><span>Cliente verificada</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section dark-section" id="contact">
+    <div class="container contact-grid">
+      <div data-aos="fade-right">
+        <p class="eyebrow">Contacto</p>
+        <h2>Reservas y pedidos</h2>
+        <p class="muted">Nos encantaría saber de ti. Envíanos un mensaje y te respondemos en menos de 24 horas.</p>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Calle Sakura 123, Centro</li>
+          <li><i class="fa-solid fa-phone"></i> +1 (555) 010-2024</li>
+          <li><i class="fa-solid fa-envelope"></i> hola@leensushi.com</li>
+          <li><i class="fa-solid fa-clock"></i> Lun–Dom · 12:00 – 23:00</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" data-aos="fade-left" novalidate>
+        <div class="field">
+          <label for="cname">Nombre</label>
+          <input id="cname" name="name" type="text" autocomplete="name" required />
+          <small class="error" data-for="cname"></small>
+        </div>
+        <div class="field">
+          <label for="cemail">Correo electrónico</label>
+          <input id="cemail" name="email" type="email" autocomplete="email" required />
+          <small class="error" data-for="cemail"></small>
+        </div>
+        <div class="field">
+          <label for="cmessage">Mensaje</label>
+          <textarea id="cmessage" name="message" rows="5" required></textarea>
+          <small class="error" data-for="cmessage"></small>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+        <p class="form-success" id="formSuccess" hidden>¡Gracias! Tu mensaje ha sido enviado.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <!-- ============ WIDGET DE CLIMA ============ -->
+<div class="weather-bar" id="weatherBar">
+  <div class="container weather-inner">
+    <i class="fa-solid fa-location-dot"></i>
+    <span id="weatherCity">La Paz, Bolivia</span>
+    <span class="weather-sep">·</span>
+    <i class="fa-solid fa-temperature-half"></i>
+    <span id="weatherTemp">--°C</span>
+    <span class="weather-sep">·</span>
+    <span id="weatherDesc">Cargando clima...</span>
+    <span class="weather-sep">·</span>
+    <i class="fa-solid fa-droplet"></i>
+    <span id="weatherHumidity">--%</span>
+  </div>
+</div>
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo-mark">鮨</span>
+          <span class="logo-text">LEEN <em>SUSHI</em></span>
+        </a>
+        <p class="muted">Sushi premium artesanal, entregado con cuidado.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/?hl=es" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.tiktok.com/" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Enlaces rápidos</h4>
+        <ul>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#promos">Promociones</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Calle Sakura 123</li>
+          <li>+1 (555) 010-2024</li>
+          <li>hola@leensushi.com</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p class="muted">Recibe novedades y ofertas exclusivas.</p>
+        <form class="newsletter" id="newsletterForm">
+          <input type="email" placeholder="Tu correo electrónico" aria-label="Correo para newsletter" required />
+          <button type="submit" aria-label="Suscribirse"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="copyright container">
+      © <span id="year"></span> Leen Sushi. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- ============ CARRITO LATERAL ============ -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-head">
+      <h3>Tu Carrito</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <div class="row"><span>Delivery</span><strong id="cartDelivery">$0.00</strong></div>
+      <div class="row total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary full" id="checkoutBtn">Finalizar Pedido</button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- Toast de notificaciones -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
